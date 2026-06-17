@@ -4,7 +4,7 @@ CREATE DATABASE IF NOT EXISTS Caisse
   COLLATE utf8mb4_general_ci;
 
 -- 2) Utiliser la base
-USE Caisse;
+-- USE Caisse;
 
 -- 3) Créer la table produits
 CREATE TABLE IF NOT EXISTS produits (
@@ -35,7 +35,6 @@ CREATE TABLE IF NOT EXISTS achat (
   FOREIGN KEY (idCaisse) REFERENCES caisse(idCaisse) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
-USE Caisse;
 
 -- 1) Insertion des 5 produits
 INSERT INTO produits (designation, prix, qteStock) VALUES

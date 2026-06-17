@@ -1,0 +1,7 @@
+git init
+
+
+git remote add origin https://github.com/mimikely352-ship-it/caisseSupermarche.git
+
+
+git pull origin dev --rebase

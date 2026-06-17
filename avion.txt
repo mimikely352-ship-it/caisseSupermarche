@@ -1,0 +1,4 @@
+on peut donner des instructions à l'avion 
+et ces instructions sont posées dans un fichier 
+ex: (meme ligne)
+inclus avec l'alea precedenth

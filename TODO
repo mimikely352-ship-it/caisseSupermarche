@@ -1,0 +1,24 @@
+TP CAISSE
+DATABASE
+TABLE : -Produits(
+    Designation
+    Prix
+    Quantité en stock 
+
+);
+        -CAISSE
+        -Achat
+
+Travaux à faire
+ACCUEIL
+Liste deroulant pour le numero de caisse + valider
+
+Page saisie des achats : 
+Numero caisse choisi (session)
+
+Produit Liste
+Quantité+validé
+resutats = tableau 
+Produit |Prix unit|Montant
+
+

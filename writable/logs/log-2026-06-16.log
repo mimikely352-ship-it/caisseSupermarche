@@ -1,0 +1,162 @@
+ERROR - 2026-06-16 18:12:28 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('D:\\xampp\\htdocs...')
+#1 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 D:\xampp\htdocs\blog-audit\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#5 D:\xampp\htdocs\blog-audit\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#6 D:\xampp\htdocs\blog-audit\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#7 D:\xampp\htdocs\blog-audit\app\Controllers\Articles.php(15): CodeIgniter\BaseModel->findAll()
+#8 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(951): App\Controllers\Articles->index()
+#9 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Articles))
+#10 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp\htdocs\blog-audit\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 D:\xampp\htdocs\blog-audit\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\xampp\htdocs\blog-audit\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\xampp\htdocs\blog-audit\system\rewrite.php(44): require_once('D:\\xampp\\htdocs...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 D:\xampp\htdocs\blog-audit\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\xampp\htdocs\blog-audit\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\blog-audit\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\xampp\htdocs\blog-audit\app\Controllers\Articles.php(15): CodeIgniter\BaseModel->findAll()
+#7 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(951): App\Controllers\Articles->index()
+#8 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Articles))
+#9 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\xampp\htdocs\blog-audit\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 D:\xampp\htdocs\blog-audit\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\xampp\htdocs\blog-audit\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\xampp\htdocs\blog-audit\system\rewrite.php(44): require_once('D:\\xampp\\htdocs...')
+#14 {main}
+CRITICAL - 2026-06-16 18:12:28 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `articles`', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Articles.php(15): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Articles->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Articles))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\xampp\\htdocs\\blog-audit\\public\\index.php')
+ERROR - 2026-06-16 18:14:11 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('D:\\xampp\\htdocs...')
+#1 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 D:\xampp\htdocs\blog-audit\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#5 D:\xampp\htdocs\blog-audit\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#6 D:\xampp\htdocs\blog-audit\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#7 D:\xampp\htdocs\blog-audit\app\Controllers\Articles.php(15): CodeIgniter\BaseModel->findAll()
+#8 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(951): App\Controllers\Articles->index()
+#9 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Articles))
+#10 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp\htdocs\blog-audit\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 D:\xampp\htdocs\blog-audit\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\xampp\htdocs\blog-audit\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\xampp\htdocs\blog-audit\system\rewrite.php(44): require_once('D:\\xampp\\htdocs...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 D:\xampp\htdocs\blog-audit\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\xampp\htdocs\blog-audit\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\blog-audit\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\xampp\htdocs\blog-audit\app\Controllers\Articles.php(15): CodeIgniter\BaseModel->findAll()
+#7 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(951): App\Controllers\Articles->index()
+#8 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Articles))
+#9 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\xampp\htdocs\blog-audit\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 D:\xampp\htdocs\blog-audit\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\xampp\htdocs\blog-audit\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\xampp\htdocs\blog-audit\system\rewrite.php(44): require_once('D:\\xampp\\htdocs...')
+#14 {main}
+CRITICAL - 2026-06-16 18:14:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `articles`', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Articles.php(15): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Articles->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Articles))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\xampp\\htdocs\\blog-audit\\public\\index.php')
+ERROR - 2026-06-16 18:31:33 --> Error connecting to the database: Exception: Unable to open database: unable to open database file in D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php:111
+Stack trace:
+#0 D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php(111): SQLite3->__construct('D:\\xampp\\htdocs...')
+#1 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#2 D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#3 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#4 D:\xampp\htdocs\blog-audit\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#5 D:\xampp\htdocs\blog-audit\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#6 D:\xampp\htdocs\blog-audit\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#7 D:\xampp\htdocs\blog-audit\app\Controllers\Articles.php(15): CodeIgniter\BaseModel->findAll()
+#8 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(951): App\Controllers\Articles->index()
+#9 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Articles))
+#10 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp\htdocs\blog-audit\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#12 D:\xampp\htdocs\blog-audit\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 D:\xampp\htdocs\blog-audit\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 D:\xampp\htdocs\blog-audit\system\rewrite.php(44): require_once('D:\\xampp\\htdocs...')
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: SQLite3 error: Unable to open database: unable to open database file in D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php:118
+Stack trace:
+#0 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(555): CodeIgniter\Database\SQLite3\Connection->connect(false)
+#1 D:\xampp\htdocs\blog-audit\system\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+#2 D:\xampp\htdocs\blog-audit\system\Database\BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+#3 D:\xampp\htdocs\blog-audit\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 D:\xampp\htdocs\blog-audit\system\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\blog-audit\system\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+#6 D:\xampp\htdocs\blog-audit\app\Controllers\Articles.php(15): CodeIgniter\BaseModel->findAll()
+#7 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(951): App\Controllers\Articles->index()
+#8 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Articles))
+#9 D:\xampp\htdocs\blog-audit\system\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 D:\xampp\htdocs\blog-audit\system\Boot.php(417): CodeIgniter\CodeIgniter->run()
+#11 D:\xampp\htdocs\blog-audit\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 D:\xampp\htdocs\blog-audit\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 D:\xampp\htdocs\blog-audit\system\rewrite.php(44): require_once('D:\\xampp\\htdocs...')
+#14 {main}
+CRITICAL - 2026-06-16 18:31:33 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [SQLite3]: SQLite3 error: Unable to open database: unable to open database file
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 606.
+ 1 SYSTEMPATH\Database\SQLite3\Connection.php(74): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseConnection.php(795): CodeIgniter\Database\SQLite3\Connection->initialize()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `articles`', [], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Articles.php(15): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Articles->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Articles))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('D:\\xampp\\htdocs\\blog-audit\\public\\index.php')
